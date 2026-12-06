@@ -7,7 +7,8 @@
 <meta property="og:title" content="הוזלת ביטוח חיים למשכנתא | בדיקה חינם">
 <meta property="og:description" content="אותו ביטוח משכנתא, מחיר נמוך יותר. בדיקה חינם להוזלת ביטוח החיים למשכנתא — אותם כיסויים בדיוק.">
 <meta property="og:locale" content="he_IL">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230e4d3c'/><g transform='translate(8 6) scale(.84)'><path d='M12 50 L50 16 L88 50' stroke='%23fff' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' fill='none'/><rect x='25' y='68' width='13' height='20' rx='3' fill='%23fff'/><rect x='43.5' y='58' width='13' height='30' rx='3' fill='%23fff'/><rect x='62' y='48' width='13' height='40' rx='3' fill='%239bd12b'/></g></svg>">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1QG5097HFX"></script>
 <script>
@@ -77,10 +78,12 @@
   .topbar{position:sticky; top:0; z-index:40; background:color-mix(in srgb, var(--paper) 88%, transparent);
     backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
   .topbar .wrap{display:flex; align-items:center; gap:14px; height:72px}
-  .brand{font-weight:800; font-size:1.6rem; line-height:1.1; display:flex; align-items:center; gap:11px}
-  .brand .mark{width:46px; height:46px; flex:none; display:block; color:var(--logo)}
-  .brand .bname{color:var(--logo); letter-spacing:-.01em}
-  .brand small{display:block; font-size:.86rem; font-weight:600; color:var(--sub); letter-spacing:.02em; margin-top:3px}
+  .brand{display:flex; flex-direction:column; align-items:center; gap:4px; line-height:1}
+  .brand img{height:44px; width:auto; display:block}
+  .brand .lg-d{display:none}
+  .brand small{display:block; font-size:.74rem; font-weight:600; color:var(--sub); letter-spacing:.06em}
+  @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .brand .lg-l{display:none} :root:not([data-theme="light"]) .brand .lg-d{display:block} }
+  :root[data-theme="dark"] .brand .lg-l{display:none} :root[data-theme="dark"] .brand .lg-d{display:block}
   .spacer{flex:1}
   .callbtn{display:inline-flex; align-items:center; gap:8px; font-weight:700; font-size:.95rem;
     padding:9px 16px; border-radius:999px; border:1px solid var(--gold);
@@ -312,8 +315,9 @@
 <div class="topbar">
   <div class="wrap">
     <div class="brand">
-      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M12 50 L50 16 L88 50" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="25" y="68" width="13" height="20" rx="3" fill="currentColor"/><rect x="43.5" y="58" width="13" height="30" rx="3" fill="currentColor"/><rect x="62" y="48" width="13" height="40" rx="3" fill="#9bd12b"/></svg>
-      <span class="bname">אבי פיננסים<small>פתרונות ביטוח ומשכנתאות</small></span>
+      <img class="lg-l" src="/logo.png" alt="אבי פיננסים" width="162" height="44">
+      <img class="lg-d" src="/logo-white.png" alt="אבי פיננסים" width="162" height="44">
+      <small>פתרונות ביטוח ומשכנתאות</small>
     </div>
     <span class="spacer"></span>
     <a class="callbtn" href="#lead2">לבדיקת הוזלה חינם ←</a>
