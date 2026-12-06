@@ -77,10 +77,10 @@
   .topbar{position:sticky; top:0; z-index:40; background:color-mix(in srgb, var(--paper) 88%, transparent);
     backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
   .topbar .wrap{display:flex; align-items:center; gap:14px; height:72px}
-  .brand{font-weight:800; font-size:1.42rem; line-height:1.15; display:flex; align-items:center; gap:11px}
+  .brand{font-weight:800; font-size:1.6rem; line-height:1.1; display:flex; align-items:center; gap:11px}
   .brand .mark{width:46px; height:46px; flex:none; display:block; color:var(--logo)}
-  .brand .accent{color:var(--gold)}
-  .brand small{display:block; text-align:center; font-size:.86rem; font-weight:600; color:var(--sub); letter-spacing:.02em; margin-top:2px}
+  .brand .bname{color:var(--logo); letter-spacing:-.01em}
+  .brand small{display:block; font-size:.86rem; font-weight:600; color:var(--sub); letter-spacing:.02em; margin-top:3px}
   .spacer{flex:1}
   .callbtn{display:inline-flex; align-items:center; gap:8px; font-weight:700; font-size:.95rem;
     padding:9px 16px; border-radius:999px; border:1px solid var(--gold);
@@ -312,7 +312,7 @@
   <div class="wrap">
     <div class="brand">
       <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M12 50 L50 16 L88 50" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="25" y="68" width="13" height="20" rx="3" fill="currentColor"/><rect x="43.5" y="58" width="13" height="30" rx="3" fill="currentColor"/><rect x="62" y="48" width="13" height="40" rx="3" fill="#9bd12b"/></svg>
-      <span>ביטוח <span class="accent">חכם</span> למשכנתא<small>מבית אבי פיננסים</small></span>
+      <span class="bname">אבי פיננסים<small>ביטוח חכם למשכנתא</small></span>
     </div>
     <span class="spacer"></span>
     <a class="callbtn" href="#lead2">לבדיקת הוזלה חינם ←</a>
