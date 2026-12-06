@@ -7,7 +7,7 @@
 <meta property="og:title" content="הוזלת ביטוח חיים למשכנתא | בדיקה חינם">
 <meta property="og:description" content="אותו ביטוח משכנתא, מחיר נמוך יותר. בדיקה חינם להוזלת ביטוח החיים למשכנתא — אותם כיסויים בדיוק.">
 <meta property="og:locale" content="he_IL">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#127968;</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230e4d3c'/><g transform='translate(8 6) scale(.84)'><path d='M12 50 L50 16 L88 50' stroke='%23fff' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' fill='none'/><rect x='25' y='68' width='13' height='20' rx='3' fill='%23fff'/><rect x='43.5' y='58' width='13' height='30' rx='3' fill='%23fff'/><rect x='62' y='48' width='13' height='40' rx='3' fill='%239bd12b'/></g></svg>">
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1QG5097HFX"></script>
 <script>
@@ -37,7 +37,7 @@
     --gold:#b0842a; --gold-lite:#d3ab4d; --gold-soft:#f3e7c8;
     --paper:#f6f2ea; --paper-2:#efe8d8; --card:#ffffff;
     --text:#1d212a; --sub:#635c50; --line:#e4dcc9;
-    --save:#2c7a4d; --save-soft:#e0f0e5;
+    --save:#2c7a4d; --save-soft:#e0f0e5; --logo:#0e4d3c;
     --shadow:0 10px 30px rgba(28,22,8,.09); --shadow-lg:0 24px 60px rgba(28,22,8,.16);
     --r:14px;
   }
@@ -46,7 +46,7 @@
       --paper:#12151b; --paper-2:#171b22; --card:#1b2028;
       --text:#ece7da; --sub:#a49c8c; --line:#2a303a;
       --gold:#cba24a; --gold-lite:#e2c069; --gold-soft:#3a3115;
-      --save:#5fc088; --save-soft:#183226;
+      --save:#5fc088; --save-soft:#183226; --logo:#ece7da;
       --shadow:0 10px 30px rgba(0,0,0,.4); --shadow-lg:0 24px 60px rgba(0,0,0,.55);
     }
   }
@@ -54,7 +54,7 @@
     --paper:#12151b; --paper-2:#171b22; --card:#1b2028;
     --text:#ece7da; --sub:#a49c8c; --line:#2a303a;
     --gold:#cba24a; --gold-lite:#e2c069; --gold-soft:#3a3115;
-    --save:#5fc088; --save-soft:#183226;
+    --save:#5fc088; --save-soft:#183226; --logo:#ece7da;
     --shadow:0 10px 30px rgba(0,0,0,.4); --shadow-lg:0 24px 60px rgba(0,0,0,.55);
   }
 
@@ -77,8 +77,7 @@
     backdrop-filter:blur(10px); border-bottom:1px solid var(--line)}
   .topbar .wrap{display:flex; align-items:center; gap:14px; height:62px}
   .brand{font-weight:800; font-size:1.08rem; display:flex; align-items:center; gap:9px}
-  .brand .mark{width:30px; height:30px; border-radius:8px; display:grid; place-items:center;
-    background:linear-gradient(135deg,var(--gold),var(--gold-lite)); color:#1b1405; font-weight:800}
+  .brand .mark{width:36px; height:36px; flex:none; display:block; color:var(--logo)}
   .brand .accent{color:var(--gold)}
   .brand small{display:block; text-align:center; font-size:.66rem; font-weight:600; color:var(--sub); letter-spacing:.02em}
   .spacer{flex:1}
@@ -311,7 +310,7 @@
 <div class="topbar">
   <div class="wrap">
     <div class="brand">
-      <span class="mark">ב</span>
+      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M12 50 L50 16 L88 50" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="25" y="68" width="13" height="20" rx="3" fill="currentColor"/><rect x="43.5" y="58" width="13" height="30" rx="3" fill="currentColor"/><rect x="62" y="48" width="13" height="40" rx="3" fill="#9bd12b"/></svg>
       <span>ביטוח <span class="accent">חכם</span> למשכנתא<small>מבית אבי פיננסים</small></span>
     </div>
     <span class="spacer"></span>
