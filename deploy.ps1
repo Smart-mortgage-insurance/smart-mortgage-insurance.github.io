@@ -9,6 +9,10 @@ param([string]$Message = "Update landing page")
 $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
+# kulmus/index.html = copy of index.html for visitors from Kulmus (lead field מקור=קולמוס)
+python make_kulmus.py
+if ($LASTEXITCODE -ne 0) { throw "make_kulmus.py failed - kulmus copy not rebuilt, nothing pushed" }
+
 git add -A
 git commit -m $Message
 if ($?) { git push }
